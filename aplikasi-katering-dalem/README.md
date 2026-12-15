@@ -27,7 +27,8 @@ Isi sesuai penggunaan sebenarnya, misalnya HTML, CSS, JavaScript, Google Apps Sc
 Jelaskan cara membuka proyek, menghubungkan spreadsheet, mengatur izin, dan deployment jika sudah diterapkan. Jangan publikasikan token atau data pelanggan.
 
 ## Dokumentasi dan pengujian
-Tambahkan screenshot asli. Isi hasil aktual pada `docs/pengujian.md`.
+<img width="599" height="800" alt="image" src="https://github.com/user-attachments/assets/c9007370-fd48-46fe-a85f-6b417263d366" />
+. Isi hasil aktual pada `docs/pengujian.md`.
 
 ## Tautan demo
 `[https://drive.google.com/file/d/1kH0N11V2s_0k1flz0HfnoUnBC0QmG6Ga/view?usp=sharing]`
