@@ -30,4 +30,4 @@ Jelaskan cara membuka proyek, menghubungkan spreadsheet, mengatur izin, dan depl
 Tambahkan screenshot asli. Isi hasil aktual pada `docs/pengujian.md`.
 
 ## Tautan demo
-`[Tambahkan URL Web App jika tersedia dan aman dibagikan.]`
+`[https://drive.google.com/file/d/1kH0N11V2s_0k1flz0HfnoUnBC0QmG6Ga/view?usp=sharing]`
