@@ -1,6 +1,6 @@
 # portofolio-informatika-
 Portofolio digital berisi kumpulan proyek dan hasil karya bidang Informatika.
-# Katering Dalem — Web Katalog & Pemesanan WhatsApp
+# Katering Ndalem — Web Katalog & Pemesanan WhatsApp
 
 Aplikasi web katalog menu katering rumahan/acara dengan keranjang belanja interaktif dan formulir pemesanan terintegrasi format pesan WhatsApp.
 
