@@ -1,4 +1,4 @@
-# Aplikasi Pemesanan Katering Online — Katering Dalem
+# Aplikasi Pemesanan Katering Online — Katering Ndalem
 
 **Status:** `[KONSEP / DALAM PENGEMBANGAN / SELESAI]`  
 **Pemilik:** Rizky Azis Ramadhan
